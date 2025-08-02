@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <title>ฟอร์มของที่ระลึก 30 ปี CS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-green-200 from-blue-100 to-blue-200 min-h-screen p-6 font-sans">
+  <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-xl p-8 space-y-6">
+
+    <!-- Header -->
+    <header class="text-center">
+      <h1 class="text-3xl font-bold text-blue-700">ขายของที่ระลึก 30 ปี สาขาวิชาวิทยาการคอมพิวเตอร์</h1>
+      <p class="text-gray-600 mt-2">แบบฟอร์มกรอกข้อมูลสินค้า </p>
+    </header>
+
+    <!-- Form -->
+    <form class="space-y-6">
+      <!-- ชื่อสินค้า -->
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">ชื่อสินค้า</label>
+        <input type="text" placeholder="เช่น เสื้อครบรอบ 30 ปี" class="w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+      </div>
+
+      <!-- ประเภทสินค้า -->
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">ประเภทสินค้า</label>
+        <select class="w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+          <option>เสื้อ</option>
+          <option>กระเป๋า</option>
+          <option>แก้ว</option>
+          <option>หมวก</option>
+          <option>ร่ม</option>
+          <option>เข็มกลัด</option>
+          <option>สมุด</option>
+          <option>ปากกา</option>
+        </select>
+      </div>
+
+      <!-- สี -->
+     <div>
+         <label for="prdcoloe">สี</label>
+         <div class="p-2">
+        <input type="radio" name="prdcoloe" value="blue">น้ำเงิน
+        <input type="radio" name="prdcoloe" value="gray">เทา
+        <input type="radio" name="prdcoloe" value="black">ดำ
+       <input type="radio" name="prdcoloe" value="white">ขาว
+      </div>
+     </div>
+
+
+      <!-- ขนาด -->
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">ขนาด</label>
+        <select class="w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+          <option class="text-gray-400">----เลือกขนาด----</option>
+            <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+          <option>XXL</option>
+          <option>3XL</option>
+        </select>
+      </div>
+
+      <!-- ราคา -->
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">ราคา (บาท)</label>
+        <input type="number" placeholder="เช่น 250" class="w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+      </div>
+        <!-- จำนวน -->
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">จำนวน</label>
+        <input type="number" placeholder="เช่น 2" class="w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+      </div>
+
+      <!-- รูปภาพ -->
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">อัปโหลดรูปภาพสินค้า</label>
+        <input type="file" class="w-full border rounded-lg px-4 py-2 bg-white focus:outline-none focus:ring-2 focus:ring-blue-400">
+      </div>
+
+      <!-- ปุ่มบันทึก -->
+      <div class="text-center">
+        <a href="s.html" class="bg-green-500 text-white px-6 py-2 rounded-lg shadow hover:bg-green-600 transition">สั่งสินค้า</a>
+      </div>
+    </form>
+
+  </div>
+</body>
+
+</html>

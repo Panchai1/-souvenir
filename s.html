@@ -1,0 +1,72 @@
+<!-- customer.html -->
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <title>สั่งซื้อของที่ระลึก</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-green-200 min-h-screen flex items-center justify-center p-6">
+  <form class="bg-white w-full max-w-2xl p-8 rounded-xl shadow-lg space-y-6">
+    <h1 class="text-3xl font-bold text-center text-indigo-700">แบบฟอร์มสั่งซื้อของที่ระลึก</h1>
+
+    <!-- ชื่อ นามสกุล -->
+    <div>
+      <label class="block font-medium">ชื่อ-นามสกุล</label>
+      <input type="text" name="fullname" class="w-full border p-2 rounded" required>
+    </div>
+
+    <!-- ที่อยู่ -->
+    <div>
+      <label class="block font-medium">ที่อยู่</label>
+      <textarea name="address" rows="3" class="w-full border p-2 rounded" required></textarea>
+    </div>
+
+    <!-- เบอร์โทร -->
+    <div>
+      <label class="block font-medium">เบอร์โทรศัพท์</label>
+      <input type="tel" name="phone" class="w-full border p-2 rounded" required>
+    </div>
+
+    <!-- รายการสินค้า -->
+    <div>     
+      <label class="block font-medium">ช่องทางชำระเงิน</label>
+      <select name="payment_method" class="w-full border p-2 rounded" required>
+        <option>โอนผ่านธนาคาร</option>
+        <option>PromptPay</option>
+        <option>เงินสด (รับเองเท่านั้น)</option>
+      </select>
+    </div>
+     
+    <!-- แนบสลิป -->
+    <div>
+      <label class="block font-medium">แนบสลิปการชำระเงิน</label>
+      <input type="file" name="slip" accept="image/*" class="w-full border p-2 rounded bg-white" required>
+    </div>
+
+    <!-- วันที่ซื้อ -->
+    <div>
+      <label class="block font-medium">วันที่ซื้อ</label>
+      <input type="date" name="purchase_date" class="w-full border p-2 rounded" required>
+    </div>
+
+    <!-- วิธีรับของ -->
+    <div>
+      <label class="block font-medium">วิธีรับสินค้า</label>
+      <select name="receive_method" class="w-full border p-2 rounded" required>
+        <option>รับเอง</option>
+        <option>จัดส่ง</option>
+      </select>
+    </div>
+
+   
+    <!-- ปุ่ม -->
+    <div class="text-center">
+      <button type="submit" class="bg-indigo-600 text-white px-6 py-2 rounded hover:bg-indigo-700">ส่งคำสั่งซื้อ</button>
+    </div>
+  </form>
+</body>
+
+</html>
